@@ -1,0 +1,28 @@
+:root{
+  --bg:#0b0e12; --card:#0f141a; --border:#1f2937; --ink:#e5e7eb;
+  --muted:#94a3b8; --primary:#0F7CFF; --secondary:#7B61FF;
+  --radius:14px;
+}
+:root.light{ --bg:#ffffff; --card:#ffffff; --border:#e5e7eb; --ink:#111827; --muted:#6b7280; }
+*{box-sizing:border-box} html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Inter','Segoe UI',Roboto}
+.app-header{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--border);background:linear-gradient(135deg, rgba(15,124,255,.15), rgba(123,97,255,.15))}
+.app-header .logo{height:28px;border-radius:6px}
+.app-header h1{font-size:16px;margin:0;font-weight:800}
+.grow{flex:1}
+.icon-btn{border:1px solid var(--border);background:var(--card);color:var(--ink);padding:8px 10px;border-radius:10px}
+.btn{border:1px solid var(--border);background:var(--card);color:var(--ink);padding:10px 12px;border-radius:12px}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn.small{padding:8px 10px;font-size:13px}
+.tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:10px;border-bottom:1px solid var(--border);position:sticky;top:56px;background:var(--bg)}
+.tabs button{padding:10px;border:1px solid var(--border);background:var(--card);border-radius:10px;color:var(--ink)}
+.tabs button.active{outline:2px solid var(--primary)}
+#app{padding:12px 12px 96px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:12px;margin-bottom:10px}
+.kb{color:var(--muted);font-size:12px}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;border:1px solid var(--border);font-size:12px}
+.stage{padding:6px 10px;border-radius:999px;border:1px dashed var(--primary);color:var(--primary)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.fab{position:fixed;right:16px;bottom:16px;background:var(--primary);color:#fff;border:0;border-radius:20px;padding:14px 18px;font-size:18px;box-shadow:0 10px 30px rgba(15,124,255,.5)}
+.input, select, textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:transparent;color:var(--ink)}
+.table{width:100%;border-collapse:collapse} .table th,.table td{border-bottom:1px solid var(--border);padding:8px;text-align:left} .table th{color:var(--muted);font-weight:600;font-size:12px}
+.hidden{display:none}
